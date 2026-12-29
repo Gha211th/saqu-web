@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Perbarui domain di bawah ini setelah domain resmi sekolah aktif
+# Sitemap: https://DOMAIN-SEKOLAH-NANTI.id/sitemap.xml

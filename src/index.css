@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+/* Token warna 60-30-10 & tipografi (sumber tunggal, hindari hex berulang di komponen) */
+@theme {
+  /* 60% Dasar */
+  --color-krem: #faf8f1;
+  --color-putih: #ffffff;
+
+  /* 30% Utama */
+  --color-hijau: #2f6b45;
+  --color-hijau-muda: #e8f0e4;
+  --color-hijau-gelap: #234f34;
+
+  /* 10% Aksen (hanya untuk CTA) */
+  --color-jingga: #b4551a;
+  --color-jingga-gelap: #974514;
+
+  /* Dekoratif (porsi kecil, bukan untuk teks di latar terang) */
+  --color-kuning: #f2c94c;
+  --color-lembayung: #a9a8d8;
+
+  /* Teks */
+  --color-teks: #243127;
+  --color-teks-sekunder: #53625a;
+
+  /* Garis batas halus */
+  --color-garis: #d5dfd0;
+
+  /* Font */
+  --font-heading: "Nunito", ui-rounded, system-ui, -apple-system, sans-serif;
+  --font-body: "Poppins", "Nunito", system-ui, -apple-system, sans-serif;
+
+  /* Bayangan tipis */
+  --shadow-kartu: 0 4px 20px -6px rgba(36, 49, 39, 0.08);
+  --shadow-kartu-hover: 0 12px 28px -10px rgba(36, 49, 39, 0.14);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-krem);
+    color: var(--color-teks);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-krem);
+    color: var(--color-teks);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    color: var(--color-teks);
+    line-height: 1.2;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  [aria-disabled="true"] {
+    cursor: not-allowed;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-kuning);
+    outline-offset: 2px;
+  }
+}
+
+/* Bentuk organik lembut untuk foto Hero */
+.bentuk-organik {
+  border-radius: 58% 42% 47% 53% / 44% 55% 45% 56%;
+}
+
+/* Garis bawah judul dekoratif warna kuning */
+.garis-kuning {
+  display: inline-block;
+  width: 64px;
+  height: 5px;
+  border-radius: 9999px;
+  background-color: var(--color-kuning);
+}
